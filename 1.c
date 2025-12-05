@@ -2,8 +2,10 @@
 
 int main()
 {
-    int a = 10;
-    int b = 5;
+    printf("Enter two numbers:\n");
+    int a;
+    int b;
+    scanf("%d%d", &a, &b);
     int c = a + b;
     printf("%d", c);
     return 0;
